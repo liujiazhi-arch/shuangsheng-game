@@ -1,0 +1,15 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+
+# macOS 系统文件
+.DS_Store
+
+# AI 工具配置
+.claude/
+CLAUDE.md
+
+# 备份文件
+game-backup.js

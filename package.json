@@ -1,0 +1,25 @@
+{
+  "name": "shuangsheng-game",
+  "version": "1.0.0",
+  "description": "双升扑克牌网页游戏",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "双升",
+    "扑克牌",
+    "游戏"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
